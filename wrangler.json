@@ -1,0 +1,10 @@
+{
+  "name": "checked",
+  "main": "checked-app.js",
+  "compatibility_date": "2025-06-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "checked-db" }
+  ]
+}
